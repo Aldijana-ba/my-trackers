@@ -1,0 +1,40 @@
+.blue-nav-bar {
+  background-color: #1a00ff; 
+  display: flex;
+  padding: 12px 30px;
+  gap: 40px; 
+  margin-top: 10px;
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.nav-item:hover {
+  text-decoration: underline; 
+}
+
+.welcome-section {
+  padding: 40px 30px;
+  font-family: 'Arial', sans-serif;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.lorem-text {
+  max-width: 900px;
+  line-height: 1.5;
+  font-size: 16px;
+  color: #000;
+}

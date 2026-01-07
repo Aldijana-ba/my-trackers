@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fff;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+}
+
+.top-logo-container {
+    padding: 10px 40px;
+    text-align: left;
+}
+
+.main-app-logo {
+    width: 450px; 
+    height: auto;
+}
+
+.blue-nav-bar {
+    background-color: #0000FF;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    width: 100%;
+}
+
+.nav-item {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.nav-item.active {
+    text-decoration: underline;
+}
+
+.page-title {
+    color: #0000FF;
+    margin: 30px 0 10px 50px;
+    font-size: 22px;
+}
+
+.auth-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    padding: 40px 20px;
+    min-height: 60vh;
+}
+
+.auth-box {
+    width: 350px;
+    padding: 30px;
+    background-color: #A0C4FF; 
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-header header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.auth-field {
+    width: 90%;
+    height: 45px;
+    margin-bottom: 15px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    padding: 0 15px;
+    outline: none;
+    font-style: italic;
+}
+
+.theme-selection {
+    text-align: left;
+    margin: 10px 0 20px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+.tema-zelena .auth-box { background-color: #d4edda !important; border: 2px solid #28a745; }
+.tema-roza   .auth-box { background-color: #f8d7da !important; border: 2px solid #e83e8c; }
+.tema-plava  .auth-box { background-color: #3160ac !important; border: 2px solid #0000FF; }
+.tema-tamna  .auth-box { background-color: #343a40 !important; color: white; }
+.tema-tamna  .auth-header header { color: white; }
+
+.tema-cyberpunk .auth-box { 
+    background-color: #f3f315 !important; 
+    border: 5px solid #00ff00; 
+    box-shadow: 10px 10px 0px #ff00ff;
+}
+
+.blue-submit-btn {
+    width: 150px;
+    height: 40px;
+    background-color: #0000FF;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.blue-submit-btn:hover {
+    background-color: #000099;
+    transform: scale(1.05);
+}
+
+footer {
+    padding: 20px 0;
+    background: #777777;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}

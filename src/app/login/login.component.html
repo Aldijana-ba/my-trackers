@@ -1,0 +1,64 @@
+<div class="top-logo-container">
+    <img src="/logo-ipi.png" class="main-app-logo" alt="IPI Logo">
+</div>
+
+<div class="blue-nav-bar">
+    <a href="/ipi.html" class="nav-item">O KURSEVIMA</a>
+    <a href="/ipipopis.html" class="nav-item">POPIS KURSEVA</a>
+    <a href="/ipiraspored.html" class="nav-item">RASPORED KURSEVA</a>
+    <a href="/ipiStudentFunZone.html" class="nav-item">STUDENT FUN ZONE</a>
+    <a href="/ipikontakt.html" class="nav-item">KONTAKT</a>
+    <a href="/login" class="nav-item active">LOGIN/REGISTER</a>
+</div>
+
+<div class="auth-wrapper" [ngClass]="izabranaTema">
+    <div class="auth-box">
+        <div class="auth-header">
+            <header>LOGIN</header>
+        </div>
+        
+        <div class="input-container">
+            <input type="text" class="auth-field" placeholder="Email" [(ngModel)]="imeKorisnika">
+        </div>
+        
+        <div class="input-container">
+            <input type="password" class="auth-field" placeholder="Password">
+        </div>
+
+        <div class="btn-container">
+            <button class="blue-submit-btn" (click)="prijaviSe()">Login</button>
+        </div>
+    </div>
+
+    <div class="auth-box">
+        <div class="auth-header">
+            <header>REGISTER</header>
+        </div>
+        
+        <div class="input-container">
+            <input type="text" class="auth-field" placeholder="Ime" [(ngModel)]="imeKorisnika">
+        </div>
+        <div class="input-container">
+            <input type="email" class="auth-field" placeholder="Email">
+        </div>
+        <div class="input-container">
+            <input type="password" class="auth-field" placeholder="Password">
+        </div>
+        <div class="input-container">
+            <input type="text" class="auth-field" placeholder="Izbor teme:" disabled>
+        </div>
+
+        <div class="theme-selection">
+            <label><input type="radio" name="tema" (change)="promijeniTemu('tema-zelena')"> zelena</label>
+            <label><input type="radio" name="tema" (change)="promijeniTemu('tema-plava')" checked> plava</label>
+            <label><input type="radio" name="tema" (change)="promijeniTemu('tema-roza')"> roza</label>
+            <label><input type="radio" name="tema" (change)="promijeniTemu('tema-tamna')"> tamna/dark</label>
+        </div>
+
+        <div class="btn-container">
+            <button class="blue-submit-btn" (click)="registrujSe()">Register</button>
+        </div>
+    </div>
+</div>
+
+<footer> &copy; Internacionalna poslovno-informaciona akademija Tuzla</footer>

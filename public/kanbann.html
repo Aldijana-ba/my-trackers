@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+	  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	  <title>Kanban ploča</title>
+	  <link rel="stylesheet" href="kanban.css">
+</head>
+<body>
+
+      <h1>Kanban ploča</h1>
+
+
+      <div class="buttons">
+           <button id="addTaskBtn">Dodaj zadatak</button>
+           <button id="saveBoardBtn">Snimi</button>		   
+	       <button id="clearBoardBtn">Očisti ploču</button>   
+	</div>	   
+	  
+	  <div id="taskModal" class="modal">
+	     <div class="modal-content">
+		 <h3>Dodaj zadatak</h3>
+		 <input type="text" id="taskInput" placeholder="Vaš zadatak..." />
+		 <div class="modal-buttons">
+		   <button id="modalAdd">Dodaj</button>
+		   <button id="modalCancel">Poništi</button>
+		   </div>
+	   </div>
+    </div>
+	
+	  <div id="clearModal" class="modal">
+	    <div class="modal-content">
+	      <h3>Očisti cijelu ploču?</h3>
+		  <p>Ova se radnja ne može poništiti.</p>
+		  <div class="modal-buttons">
+		    <button id="clearYes" style="backround:#e74c3c;">Očisti</button>
+			<button id="clearNo">Poništi</button>
+			</div>
+		</div>
+	</div>
+	
+	
+	
+	      <div class="board">		  
+			  <div class="column" data-status="todo">
+				  <h2>To Do</h2>
+				  <div class="taskList">
+				  <div class="task">Napraviti "Bingo" webstranicu...</div>
+        <div class="task">Napraviti "Kviz" stranicu...</div>
+        <div class="task">Odraditi sve vježbe od početka semestra...</div>
+        <div class="task">Napraviti svoju verziju IPIA webstranice</div>
+				  
+				  </div>
+			  </div>
+			  
+			  
+			  <div class="column" data-status="progress">
+				  <h2>In Progress</h2>
+				  <div class="taskList"></div> 
+				  <div class="task">Istražiti šta je to "single page" u HTML5</div>
+        <div class="task">
+            Napraviti GitHub account, napisati mail i poslati link na repository...
+        </div> 
+			  </div>
+			  
+			  
+			  <div class="column" data-status="done">
+				  <h2>Done</h2>
+				  <div class="taskList"></div>
+				  <div class="task">Instalirati i podesiti XAMPP</div>
+			  </div>
+		 </div>
+	</div>
+	
+<footer>
+    <p>Web programiranje &copy Internacionalna poslovno-informaciona akademija Tuzla</p>
+</footer>
+
+     <script src="kanban.js"></script>
+</body>
+</html>

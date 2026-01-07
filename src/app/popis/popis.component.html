@@ -1,0 +1,67 @@
+<div class="main-container">
+  <img src="/logo-ipi.png" class="brand-logo" alt="IPI Logo">
+
+  <div class="nav-pills">
+    <button class="pill" (click)="navigacija('profile')">PROFIL</button>
+    <button class="pill" (click)="navigacija('funzone')">FUN ZONE</button>
+    <button class="pill" (click)="navigacija('trackers')">TRACKERS</button>
+  </div>
+
+  <div class="content" *ngIf="prikaz === 'profile' || prikaz === 'welcome'">
+    <h2>Dobrodošli !</h2>
+    <p>Vaš osobni centar za produktivnost i analitiku.</p>
+  </div>
+
+  <div class="content" *ngIf="prikaz === 'funzone'">
+    <h2>Student Fun Zone</h2>
+    <div class="pill-group">
+      <a href="/bingo.html" target="_blank" class="pill-link blue">Bingo</a>
+      <a href="/kviz.html" target="_blank" class="pill-link green">Kviz</a>
+      <a href="/whiteboard.html" target="_blank" class="pill-link pink">Whiteboard</a>
+      <a href="/kanbann.html" target="_blank" class="pill-link orange">Kanban</a>
+      <a href="/visionboard.html" target="_blank" class="pill-link purple">Vision Board</a>
+    </div>
+  </div>
+
+  <div class="content" *ngIf="prikaz === 'trackers'">
+    <div class="status-box">
+      <span class="tag">SISTEMSKA ANALIZA</span>
+      <p class="txt">{{ statusnaPoruka }}</p>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="card">
+        <div class="card-head"><span>PRAĆENJE SNA</span><input type="number" [(ngModel)]="satiSpavanja" (change)="osvjeziAnalizu()"></div>
+        <canvas id="sleepChart"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><span>PRAĆENJE VODE</span><input type="number" [(ngModel)]="voda" (change)="osvjeziAnalizu()"></div>
+        <canvas id="waterChart"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><span>PRAĆENJE UČENJA</span><input type="number" [(ngModel)]="satiUcenja" (change)="osvjeziAnalizu()"></div>
+        <canvas id="studyChart"></canvas>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><span>PRAĆENJE KALENDARA</span></div>
+        <canvas id="calendarChart"></canvas>
+        <div class="card-footer">Analiza nadolazećih rokova</div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><span>PRAĆENJE NAVIKA</span></div>
+        <canvas id="habitChart"></canvas>
+        <div class="card-footer">Uspješnost navika u tjednu</div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><span>NAPREDAK U TEČAJU</span></div>
+        <canvas id="courseChart"></canvas>
+        <div class="card-footer">Status položenih predmeta</div>
+      </div>
+    </div>
+  </div>
+</div>

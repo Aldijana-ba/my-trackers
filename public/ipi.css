@@ -1,0 +1,155 @@
+html {
+    background: #ffffff;
+}
+
+body {
+    background: white;
+    font-size: 14px; 
+    font-family: sans-serif; 
+    color: #484645;
+    margin: 0;
+    line-height: 1.6;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+}
+
+
+#menu {
+    background-color: #0000FF;
+    display: flex;
+    justify-content: space-around; 
+    padding: 12px 0;
+    width: 100%;
+}
+
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+
+#menu ul li {
+    display: inline;
+}
+
+#menu ul li a {
+    color: white !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    font-size: 13px;
+    font-family: sans-serif;
+    transition: 0.3s;
+}
+
+#menu ul li a:hover, #menu ul li a.active {
+    text-decoration: underline !important;
+}
+
+img[alt="Kursevi IPI"] {
+    width:450px; 
+    height: auto;
+    margin: 10px 40px;
+}
+
+h2, h3 {
+    color: #0000FF;
+    margin-left: 20px;
+}
+
+p, ul {
+    margin-left: 20px;
+}
+
+.igrice-container {
+    display: flex;
+    flex-wrap: wrap;     
+    justify-content: center;
+    gap: 20px;             
+    padding: 40px 20px;
+}
+
+.igrica-button {
+    display: inline-block;
+    padding: 15px 35px;   
+    background-color: #0000FF; 
+    color: white !important;
+    text-decoration: none !important;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 50px;   
+    border: 2px solid transparent;
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 15px rgba(0, 0, 255, 0.2);
+    text-align: center;
+    min-width: 150px;
+}
+
+.igrica-button:hover {
+    background-color: white !important;
+    color: #0000FF !important;
+    border: 2px solid #0000FF;
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.igrica-button:nth-child(2) { background-color: #28a745; } 
+.igrica-button:nth-child(3) { background-color: #e83e8c; } 
+.igrica-button:nth-child(4) { background-color: #fd7e14; } 
+
+
+
+
+header, article {
+    width: 90%; 
+    margin: 0px auto;
+    background-color: white;
+}
+
+table {
+    margin-left: 20px;
+}
+article {
+    padding: 20px 40px;
+    box-sizing: border-box;
+    border-bottom: none; 
+    min-height: 600px;
+}
+
+article img {
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px; 
+}
+
+footer {
+    padding: 20px 0;
+    background: #777777;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+button {
+    background-color: #0000FF; 
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px; 
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #000099;
+}
+
+th {
+    color: white;
+    background-color: #0000FF; 
+    height: 35px;
+}
